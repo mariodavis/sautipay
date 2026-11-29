@@ -1,0 +1,19 @@
+[package]
+name = "sautipay"
+version = "0.1.0"
+description = "SautiPay Solana micropayments and community vouchers"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib", "lib"]
+name = "sautipay"
+
+[features]
+no-entrypoint = []
+no-idl = []
+no-log-ix-name = []
+cpi = ["no-entrypoint"]
+default = []
+
+[dependencies]
+anchor-lang = "0.31.1"

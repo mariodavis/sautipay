@@ -1,0 +1,36 @@
+node_modules/
+target/
+dist/
+.env
+.env.*
+!.env.example
+.DS_Store
+.anchor/
+
+# Secrets
+.env
+.env.*
+!.env.example
+**/.env
+**/.env.*
+!**/.env.example
+
+# Dependencies
+node_modules/
+frontend/node_modules/
+
+# Build outputs
+dist/
+frontend/dist/
+build/
+
+# Solana / Anchor generated files and private keypairs
+target/
+.anchor/
+.deploy/
+*.keypair
+*-keypair.json
+
+# Logs and local data
+*.log
+.DS_Store
